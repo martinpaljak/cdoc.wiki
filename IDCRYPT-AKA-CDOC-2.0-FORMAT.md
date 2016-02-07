@@ -1,0 +1,12 @@
+## Goals
+ - fast to process - no XML wrapping for *data* (but possibly OK for metadata)
+ - modern ciphers, modes and key sizes - (256bits, AEAD etc)
+ - flexibility and "freedom" in algorithm selection without changing format specification
+ - usable and meaningful without an eID as well
+ - format (and client software) must support use cases from e-government usages
+ - possible ease of integration with existing software/solutions considered a plus.
+
+Possible solution:
+ - ZIP container like [ASiC] (https://www.etsi.org/deliver/etsi_ts/102900_102999/102918/01.01.01_60/ts_102918v010101p.pdf) (OpenDocument container)
+ - keying metadata included in some XML-format, possibly [W3C draft](https://www.w3.org/2008/xmlsec/Drafts/xmlenc-core-11/)
+ - 0..1 vs 0..N encrypted files.
