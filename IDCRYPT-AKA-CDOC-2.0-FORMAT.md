@@ -1,6 +1,6 @@
 ## Goals
  - fast to process - no XML wrapping for *data* (but possibly OK for metadata)
- - modern ciphers, modes and key sizes - (256bits, AEAD etc)
+ - modern ciphers, modes and key sizes - (256bits, AEAD, non-NIST like Camellia etc)
  - flexibility and "freedom" in algorithm selection without changing format specification
  - usable and meaningful without an eID as well
  - format (and client software) must support use cases from e-government usages
