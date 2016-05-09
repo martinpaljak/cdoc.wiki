@@ -8,11 +8,12 @@
 
 ## CDOC v2
 - based on ZIP (OpenDocument with a manifest)
-- "permissive" - `mimetype` handling is SHOULD not MUST
-- v0.1 implementation should re-use xmlenc https://www.w3.org/2008/xmlsec/Drafts/xmlenc-core-11/
+  - "permissive" - `mimetype` handling is SHOULD not MUST
+- v0.1 implementation should re-use xmlenc draft https://www.w3.org/2008/xmlsec/Drafts/xmlenc-core-11/
   - but claim no conformance to the specification
 - Keying information in META-INF, payload in root
 - dedicated mime type (keep `.cdoc` as extension ?) for stand-alone encrypted payload ?
+- re-use CMS for actual payload format ? (ASN.1 length)
 
 ## Client logic when opening a `.bdoc` file with encrypted payload:
 - if manifest contains a (signed) file with mime type `TODO`, activate "encrypted payload UI" ("decrypt functionality")
