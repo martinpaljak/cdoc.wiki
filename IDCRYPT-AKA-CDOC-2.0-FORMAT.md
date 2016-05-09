@@ -8,12 +8,14 @@
 
 ## Client logic when opening a `.bdoc` file with encrypted payload:
  - if manifest contains a (signed) file with mime type `TODO`, activate "encrypted payload UI" ("decrypt functionality")
- - dedicated mime type (keep `.cdoc`) with extension for stand-alone encrypted payload ?
+ - dedicated mime type (keep `.cdoc` as extension ?) for stand-alone encrypted payload ?
 
 ## Encrypt then sign
  - Origin authentication via standard XAdES signature inside .asice
  - encrypted payload inside a signed .zip file with a specific mime type in the `manifest.xml` (`application/x-cryptodoc` ?)
    - Can re-use manifest parsing code from digidoc4j ? https://github.com/open-eid/digidoc4j/tree/master/src/org/digidoc4j/impl/bdoc/manifest
+ - TODO: where to keep the meta-info about payload, inside the wrapped .zip or separately ?
+
 
 ## Possible solution(s):
  - ZIP container like [ASiC] (http://www.etsi.org/deliver/etsi_ts/102900_102999/102918/01.03.01_60/ts_102918v010301p.pdf) (OpenDocument container)
