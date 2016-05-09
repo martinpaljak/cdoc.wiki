@@ -6,8 +6,16 @@
  - format (and client software) must support use cases from e-government usages
  - possible ease of integration with existing software/solutions considered a plus
 
-Possible solution(s):
- - ZIP container like [ASiC] (https://www.etsi.org/deliver/etsi_ts/102900_102999/102918/01.01.01_60/ts_102918v010101p.pdf) (OpenDocument container)
+## Encrypt then sign
+ - Origin authentication via standard XAdES signature inside .asice
+ - encrypted payload inside a signed .zip file with a specific mime type in the `manifest.xml` (`application/x-cryptodoc` ?)
+   - Can re-use manifest parsing code from digidoc4j ? https://github.com/open-eid/digidoc4j/tree/master/src/org/digidoc4j/impl/bdoc/manifest
+
+## Usage logic for client software after opening a .bdoc file:
+ - if manifest contains a (signed) file with mime type X, activate "encrypted payload" UI ("decrypt functionality")
+
+## Possible solution(s):
+ - ZIP container like [ASiC] (http://www.etsi.org/deliver/etsi_ts/102900_102999/102918/01.03.01_60/ts_102918v010301p.pdf) (OpenDocument container)
    - keying metadata included in some XML-format, possibly [W3C draft](https://www.w3.org/2008/xmlsec/Drafts/xmlenc-core-11/)
    - 0..1 vs 0..N encrypted files, keyed on file name
    - https://en.wikipedia.org/wiki/OpenDocument_technical_specification#Encryption
