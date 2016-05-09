@@ -6,13 +6,14 @@
  - format (and client software) must support use cases from e-government usages
  - possible ease of integration with existing software/solutions considered a plus
 
+## Client logic when opening a `.bdoc` file with encrypted payload:
+ - if manifest contains a (signed) file with mime type `TODO`, activate "encrypted payload UI" ("decrypt functionality")
+ - dedicated mime type (keep `.cdoc`) with extension for stand-alone encrypted payload ?
+
 ## Encrypt then sign
  - Origin authentication via standard XAdES signature inside .asice
  - encrypted payload inside a signed .zip file with a specific mime type in the `manifest.xml` (`application/x-cryptodoc` ?)
    - Can re-use manifest parsing code from digidoc4j ? https://github.com/open-eid/digidoc4j/tree/master/src/org/digidoc4j/impl/bdoc/manifest
-
-## Usage logic for client software after opening a .bdoc file:
- - if manifest contains a (signed) file with mime type X, activate "encrypted payload" UI ("decrypt functionality")
 
 ## Possible solution(s):
  - ZIP container like [ASiC] (http://www.etsi.org/deliver/etsi_ts/102900_102999/102918/01.03.01_60/ts_102918v010301p.pdf) (OpenDocument container)
