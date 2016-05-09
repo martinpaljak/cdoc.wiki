@@ -19,9 +19,16 @@
 ## Client logic when opening a `.bdoc` (or .asice) file with encrypted payload:
 - if manifest contains a (signed) file with mime type `application/x-ee.encrypted`, activate "encrypted payload UI" (decrypt functionality)
 
-### Encrypt then sign
- - Origin authentication via standard XAdES signature inside .asice
+### Main use case: encrypt then sign via single workflow
+ - Origin authentication via standard XAdES signature inside `.asice`
  - Can re-use manifest parsing code from digidoc4j ? https://github.com/open-eid/digidoc4j/tree/master/src/org/digidoc4j/impl/bdoc/manifest
+
+### Sign then encrypt use case:
+ - No authenticated origin information available
+ - No point on zip-within-zip-within-zip
+
+
+----
 
 ## Possible solution(s):
  - ZIP container like 
