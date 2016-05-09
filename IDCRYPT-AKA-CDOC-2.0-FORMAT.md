@@ -10,7 +10,7 @@
 ## CDOC v2
 - based on ZIP (like [ASiC](http://www.etsi.org/deliver/etsi_ts/102900_102999/102918/01.03.01_60/ts_102918v010301p.pdf) - OpenDocument container with a manifest)
   - "permissive" - `mimetype` handling is SHOULD not MUST
-- v0.1 implementation may re-use xmlenc draft https://www.w3.org/2008/xmlsec/Drafts/xmlenc-core-11/
+- v0.1 implementation may re-use [xmlenc W3C draft](https://www.w3.org/2008/xmlsec/Drafts/xmlenc-core-11/)
   - but claim no conformance to the specification
 - Keying information in `META-INF/recipients.xml`, payload in root ?
 - dedicated mime type (keep `.cdoc` as extension ?) for stand-alone encrypted payload ?
@@ -25,7 +25,7 @@
 
 ## Possible solution(s):
  - ZIP container like 
-   - keying metadata included in some XML-format, possibly [W3C draft](https://www.w3.org/2008/xmlsec/Drafts/xmlenc-core-11/)
+   - keying metadata included in some XML-format, possibly 
    - 0..1 vs 0..N encrypted files, keyed on file name
    - https://en.wikipedia.org/wiki/OpenDocument_technical_specification#Encryption
  - re-use of CMS
