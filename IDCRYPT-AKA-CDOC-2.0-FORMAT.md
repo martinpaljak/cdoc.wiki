@@ -8,7 +8,7 @@
 
 # **CDOC v2**
 - **mime type: `application/x-cryptodoc` extension: `.cdoc`**
-- *"metainfo as XML, payload as blob, inside a ZIP"*
+- *"metainfo as XML, payload as blob, inside a ZIP, with mime types"*
 - based on [OpenDocument v1.2 packages](https://docs.oasis-open.org/office/v1.2/os/OpenDocument-v1.2-os-part3.html), conforming to [OpenDocument Extended Package](https://docs.oasis-open.org/office/v1.2/os/OpenDocument-v1.2-os-part3.html#__RefHeading__752793_826425813)
   - just like [ASiC](http://www.etsi.org/deliver/etsi_ts/102900_102999/102918/01.03.01_60/ts_102918v010301p.pdf) and BDOC
   - idcrypt claims conformance to [section 2.3.2: OpenDocument Package Extended Producer](https://docs.oasis-open.org/office/v1.2/os/OpenDocument-v1.2-os-part3.html#__RefHeading__752799_826425813)
@@ -24,6 +24,7 @@
 - packaging of encrypted files SHALL conform to [section 3.4.1](https://docs.oasis-open.org/office/v1.2/os/OpenDocument-v1.2-os-part3.html#__RefHeading__752813_826425813) of OpenDocument (except everything related to actual keying and encryption process itself)
 - TODO: re-use CMS for actual payload encapsulation ?
 - initial cipher list shall depend on available implementations in BouncyCastle and OpenSSL
+- TODO: encrypted manifest for original mime type and other metadata?
 
 ## Client logic when opening a `.bdoc` (or `.asice`) file with encrypted payload:
 - if manifest contains a **signed** file with mime type `application/x-cryptodoc`, activate "encrypted payload UI" (decrypt functionality)
