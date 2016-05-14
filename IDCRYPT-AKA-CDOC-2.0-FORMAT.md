@@ -8,12 +8,13 @@
  
 
 ## CDOC v2
-- based on ZIP (like [ASiC](http://www.etsi.org/deliver/etsi_ts/102900_102999/102918/01.03.01_60/ts_102918v010301p.pdf) - OpenDocument container with a manifest)
+- based on ZIP in the form of [OpenDocument v1.2 packages](https://docs.oasis-open.org/office/v1.2/os/OpenDocument-v1.2-os-part3.html)
+  - just like [ASiC](http://www.etsi.org/deliver/etsi_ts/102900_102999/102918/01.03.01_60/ts_102918v010301p.pdf)
   - "permissive" - `mimetype` handling is SHOULD not MUST
 - v0.1 implementation may re-use [xmlenc W3C draft](https://www.w3.org/2008/xmlsec/Drafts/xmlenc-core-11/)
-  - but claim no conformance to the specification
-- Keying information in `META-INF/recipients.xml`, payload in root ?
-- dedicated mime type (keep `.cdoc` as extension ?) for stand-alone encrypted payload ?
+  - but claim NO conformance to the specification
+- Keying information in `META-INF/recipients.xml`, payload in root
+- dedicated mime type (keep `.cdoc` as extension ?) for stand-alone encrypted payload
 - re-use CMS (ASN.1 lengths) for actual payload format ?
 
 ## Client logic when opening a `.bdoc` (or .asice) file with encrypted payload:
