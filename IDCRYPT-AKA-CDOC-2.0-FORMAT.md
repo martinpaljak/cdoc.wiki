@@ -16,11 +16,13 @@
   - TODO: how to handle multiple files
 - v0.1 implementation shall re-use elements from [xmlenc W3C draft](https://www.w3.org/2008/xmlsec/Drafts/xmlenc-core-11/) for `META-INF/recipients.xml`
   - but claims NO conformance to the xmlenc specification
+  - draft must be "extended" to include non-standard ciphers
 - Supports auto-detection of `.cdoc` version:
   - v2.0 has the bytes `PK` as the first bytes of the file
   - v1.0 has the XML header `<?xml` or relevant BOM in the first bytes of the file
 - packaging of encrypted files shall conform to [section 3.4.1](https://docs.oasis-open.org/office/v1.2/os/OpenDocument-v1.2-os-part3.html#__RefHeading__752813_826425813) of OpenDocument (except everything related to actual keying and encryption process
 - re-use CMS (ASN.1 lengths) for actual payload format ?
+- original cipher list shall depend on available implementations in BouncyCastle and OpenSSL
 
 ## Client logic when opening a `.bdoc` (or .asice) file with encrypted payload:
 - if manifest contains a (**signed**) file with mime type `application/x-ee.encrypted`, activate "encrypted payload UI" (decrypt functionality)
