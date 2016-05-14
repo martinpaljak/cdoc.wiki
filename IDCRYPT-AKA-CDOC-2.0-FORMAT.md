@@ -15,7 +15,7 @@
 - Keying information in `META-INF/recipients.xml`, payload file(s) in root
 - v0.1 implementation shall re-use elements from [xmlenc W3C draft](https://www.w3.org/2008/xmlsec/Drafts/xmlenc-core-11/) for `META-INF/recipients.xml`
   - in essence similar to CDOC 1.0
-  - but claims NO conformance to the xmlenc specification
+  - but claims NO conformance to the xmlenc specification. The file SHOULD validate to schema.
   - draft itself must be "extended" to include non-standard ciphers, see [RFC 4051](https://www.ietf.org/rfc/rfc4051.txt)
 - Method for auto-detection of `.cdoc` version:
   - v2.0 has the bytes `PK` as the first two bytes of the file
