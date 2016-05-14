@@ -5,7 +5,6 @@
  - usable and meaningful without an eID as well
  - format (and client software) must support use cases from e-government scenarios
  - possible ease of integration with existing software/solutions considered a plus
- 
 
 # **CDOC v2**
 - **mime type: `application/x-cryptodoc` extension: `.cdoc`**
