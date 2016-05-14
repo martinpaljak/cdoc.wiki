@@ -8,28 +8,31 @@
  
 
 # **CDOC v2**
-- mime type: `application/x-digidoc`, extension `.cdoc`
+- **mime type: `application/x-digidoc` extension: `.cdoc`**
+- *"metainfo as XML, payload as blob, inside a ZIP"*
 - based on [OpenDocument v1.2 packages](https://docs.oasis-open.org/office/v1.2/os/OpenDocument-v1.2-os-part3.html), conforming to [OpenDocument Extended Package](https://docs.oasis-open.org/office/v1.2/os/OpenDocument-v1.2-os-part3.html#__RefHeading__752793_826425813)
-  - just like [ASiC](http://www.etsi.org/deliver/etsi_ts/102900_102999/102918/01.03.01_60/ts_102918v010301p.pdf)
+  - just like [ASiC](http://www.etsi.org/deliver/etsi_ts/102900_102999/102918/01.03.01_60/ts_102918v010301p.pdf) and BDOC
   - idcrypt claims conformance to [section 2.3.2: OpenDocument Package Extended Producer](https://docs.oasis-open.org/office/v1.2/os/OpenDocument-v1.2-os-part3.html#__RefHeading__752799_826425813)
 - Keying information in `META-INF/recipients.xml`, payload file(s) in root
-  - TODO: how to handle multiple files
+  - TODO: details on how to handle multiple files
 - v0.1 implementation shall re-use elements from [xmlenc W3C draft](https://www.w3.org/2008/xmlsec/Drafts/xmlenc-core-11/) for `META-INF/recipients.xml`
+  - in essence similar to CDOC 1.0
   - but claims NO conformance to the xmlenc specification
-  - draft must be "extended" to include non-standard ciphers
-- Supports auto-detection of `.cdoc` version:
-  - v2.0 has the bytes `PK` as the first bytes of the file
-  - v1.0 has the XML header `<?xml` or relevant BOM in the first bytes of the file
-- packaging of encrypted files shall conform to [section 3.4.1](https://docs.oasis-open.org/office/v1.2/os/OpenDocument-v1.2-os-part3.html#__RefHeading__752813_826425813) of OpenDocument (except everything related to actual keying and encryption process
-- re-use CMS (ASN.1 lengths) for actual payload format ?
-- original cipher list shall depend on available implementations in BouncyCastle and OpenSSL
+  - draft itself must be "extended" to include non-standard ciphers
+- Method for auto-detection of `.cdoc` version:
+  - v2.0 has the bytes `PK` as the first two bytes of the file
+  - v1.0 has the XML header `<?` or relevant BOM in the first bytes of the file
+- packaging of encrypted files SHALL conform to [section 3.4.1](https://docs.oasis-open.org/office/v1.2/os/OpenDocument-v1.2-os-part3.html#__RefHeading__752813_826425813) of OpenDocument (except everything related to actual keying and encryption process itself)
+- TODO: re-use CMS for actual payload encapsulation ?
+- initial cipher list shall depend on available implementations in BouncyCastle and OpenSSL
 
-## Client logic when opening a `.bdoc` (or .asice) file with encrypted payload:
-- if manifest contains a (**signed**) file with mime type `application/x-ee.encrypted`, activate "encrypted payload UI" (decrypt functionality)
+## Client logic when opening a `.bdoc` (or `.asice`) file with encrypted payload:
+- if manifest contains a **signed** file with mime type `application/x-cryptodoc`, activate "encrypted payload UI" (decrypt functionality)
 
 ### Main use case: encrypt then sign via single workflow
  - Origin authentication via standard XAdES signature inside `.asice`
- - Can re-use manifest parsing code from digidoc4j ? https://github.com/open-eid/digidoc4j/tree/master/src/org/digidoc4j/impl/bdoc/manifest
+ - The recommended end-user use case for making encrypted files
+ - enhanced use cases ([triple wrap](https://tools.ietf.org/html/rfc2634#section-1.1)) to be implemented not inside format, but with end-user UX hints
 
 ### Sign then encrypt use case:
  - No authenticated origin information available
