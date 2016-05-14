@@ -13,7 +13,6 @@
   - just like [ASiC](http://www.etsi.org/deliver/etsi_ts/102900_102999/102918/01.03.01_60/ts_102918v010301p.pdf) and BDOC
   - idcrypt claims conformance to [section 2.3.2: OpenDocument Package Extended Producer](https://docs.oasis-open.org/office/v1.2/os/OpenDocument-v1.2-os-part3.html#__RefHeading__752799_826425813)
 - Keying information in `META-INF/recipients.xml`, payload file(s) in root
-  - TODO: details on how to handle multiple files
 - v0.1 implementation shall re-use elements from [xmlenc W3C draft](https://www.w3.org/2008/xmlsec/Drafts/xmlenc-core-11/) for `META-INF/recipients.xml`
   - in essence similar to CDOC 1.0
   - but claims NO conformance to the xmlenc specification
