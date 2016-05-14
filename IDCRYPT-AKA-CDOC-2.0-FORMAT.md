@@ -8,7 +8,7 @@
  
 
 # **CDOC v2**
-- **mime type: `application/x-digidoc` extension: `.cdoc`**
+- **mime type: `application/x-cryptodoc` extension: `.cdoc`**
 - *"metainfo as XML, payload as blob, inside a ZIP"*
 - based on [OpenDocument v1.2 packages](https://docs.oasis-open.org/office/v1.2/os/OpenDocument-v1.2-os-part3.html), conforming to [OpenDocument Extended Package](https://docs.oasis-open.org/office/v1.2/os/OpenDocument-v1.2-os-part3.html#__RefHeading__752793_826425813)
   - just like [ASiC](http://www.etsi.org/deliver/etsi_ts/102900_102999/102918/01.03.01_60/ts_102918v010301p.pdf) and BDOC
