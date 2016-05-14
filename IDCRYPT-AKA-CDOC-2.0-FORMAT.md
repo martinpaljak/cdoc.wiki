@@ -6,7 +6,7 @@
  - format (and client software) must support use cases from e-government scenarios
  - origin authentication ensured for all enduser flows
 
-# **CDOC v2**
+# **CDOCv2** v0.1
 - **mime type: `application/x-cryptodoc` extension: `.cdoc`**
 - *"metainfo as XML, payload as blob, inside a ZIP, with mime types"*
 - based on [OpenDocument v1.2 packages](https://docs.oasis-open.org/office/v1.2/os/OpenDocument-v1.2-os-part3.html), conforming to [OpenDocument Extended Package](https://docs.oasis-open.org/office/v1.2/os/OpenDocument-v1.2-os-part3.html#__RefHeading__752793_826425813)
