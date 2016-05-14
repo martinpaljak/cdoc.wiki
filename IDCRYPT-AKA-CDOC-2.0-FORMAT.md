@@ -33,6 +33,7 @@
  - Origin authentication via standard XAdES signature inside `.asice`
  - The recommended end-user use case for making encrypted files
  - enhanced use cases ([triple wrap](https://tools.ietf.org/html/rfc2634#section-1.1)) to be implemented not inside format, but with end-user UX hints
+ - TODO: "sign" in this context should allow the use of identification/authentication certificate
 
 ### Sign then encrypt use case:
  - No authenticated origin information available
