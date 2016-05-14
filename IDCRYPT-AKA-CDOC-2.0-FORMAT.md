@@ -1,10 +1,10 @@
 #### Goals
- - light on resources for processing - no XML wrapping for *data* (but possibly OK for metadata)
+ - light on resources for processing - no XML wrapping for *data* (but OK for metadata)
  - modern ciphers, modes and key sizes - (256bits, AEAD, incl. non-NIST like Camellia, ChaCha etc)
- - flexibility and "freedom" in algorithm selection without changing format specification
+ - flexibility and extensibility in algorithm selection without changing the core format specification
  - usable and meaningful without an eID as well
  - format (and client software) must support use cases from e-government scenarios
- - possible ease of integration with existing software/solutions considered a plus
+ - origin authentication ensured for all enduser flows
 
 # **CDOC v2**
 - **mime type: `application/x-cryptodoc` extension: `.cdoc`**
@@ -30,7 +30,8 @@
 
 ### Main use case: encrypt then sign via single workflow
  - Origin authentication via standard XAdES signature inside `.asice`
- - The recommended end-user use case for making encrypted files
+  - TODO: authentication certificate
+ - The recommended end-user flow for making encrypted files
  - enhanced use cases ([triple wrap](https://tools.ietf.org/html/rfc2634#section-1.1)) to be implemented not inside format, but with end-user UX hints
  - TODO: "sign" in this context should allow the use of identification/authentication certificate
 
