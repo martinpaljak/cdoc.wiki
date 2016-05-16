@@ -29,6 +29,7 @@
 
 ## Client logic when opening a `.bdoc` (or `.asice`) file with encrypted payload:
 - if manifest contains a **signed** file with mime type `application/x-cryptodoc`, activate "encrypted payload UI" (decrypt functionality)
+ - TODO: nested view from triple wrap?
 
 ### Main use case: encrypt then sign via single workflow
  - The recommended end-user flow for making encrypted files
