@@ -42,3 +42,7 @@
 ### Use case: sensitive signature ([triple wrap](https://tools.ietf.org/html/rfc2634#section-1.1))
  - to be implemented not inside format, but with end-user application UX hints for the use case
  - single signed file inside decrypted .cdoc inside a .bdoc to be opened automatically by client software, either inside a new window or with some UI hints that relate it to the verified outer envelope
+
+## Implementation steps
+ - command line POC `idcrypt` Q2 2016
+ - `qcryptodoc` GUI in Qt Q3 (latest Q4) 2016
