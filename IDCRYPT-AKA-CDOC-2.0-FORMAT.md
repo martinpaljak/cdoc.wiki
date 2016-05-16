@@ -12,12 +12,13 @@
 - based on [OpenDocument v1.2 packages](https://docs.oasis-open.org/office/v1.2/os/OpenDocument-v1.2-os-part3.html), conforming to [OpenDocument Extended Package](https://docs.oasis-open.org/office/v1.2/os/OpenDocument-v1.2-os-part3.html#__RefHeading__752793_826425813)
   - just like [ASiC](http://www.etsi.org/deliver/etsi_ts/102900_102999/102918/01.03.01_60/ts_102918v010301p.pdf) and BDOC
   - idcrypt claims conformance to [section 2.3.2: OpenDocument Package Extended Producer](https://docs.oasis-open.org/office/v1.2/os/OpenDocument-v1.2-os-part3.html#__RefHeading__752799_826425813)
-  - specification SHALL be permissive on mimetype handling
+  - implementations SHALL be permissive on mimetype handling when opening containers
 - Keying information in `META-INF/recipients.xml`, payload file(s) in root
 - v0.1 implementation shall re-use elements from [xmlenc W3C draft](https://www.w3.org/2008/xmlsec/Drafts/xmlenc-core-11/) for `META-INF/recipients.xml`
   - in essence same as CDOC 1.0
   - but claims NO conformance to the xmlenc specification. The file SHOULD validate to xmlenc schema but MAY choose not to
   - draft itself must be extended to include non-standard ciphers (ChaCha), see [RFC 6931](https://tools.ietf.org/html/rfc6931)
+  - XML SHALL be UTF-8 *only*
 - Method for auto-detection of `.cdoc` version:
   - v2.0 has the bytes `PK` as the first two bytes of the file
   - v1.0 has the XML header `<?` or relevant BOM in the first bytes of the file
