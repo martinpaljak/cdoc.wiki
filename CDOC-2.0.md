@@ -4,7 +4,7 @@
  - algorithm agility without changing the core format specification
  - usable and meaningful without an eID as well
  - format (and client software) must support use cases from e-government scenarios
- - origin authentication SHALL be ensured for all end user use cases
+ - origin authentication SHALL be ensured for all end user use cases by implementations
 
 # **CDOCv2** DRAFT v0.1
 - **mime type: `application/x-cryptodoc` extension: `.cdoc`**
