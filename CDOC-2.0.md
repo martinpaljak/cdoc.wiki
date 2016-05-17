@@ -1,7 +1,7 @@
 #### Goals
  - light on resources for processing - no XML wrapping for *data* (but OK for metadata)
  - modern ciphers, modes and key sizes - (256bits, AEAD, incl. non-NIST like Camellia, ChaCha etc)
- - flexibility and extensibility in algorithm selection without changing the core format specification
+ - algorithm agility without changing the core format specification
  - usable and meaningful without an eID as well
  - format (and client software) must support use cases from e-government scenarios
  - origin authentication SHALL be ensured for all end user use cases
