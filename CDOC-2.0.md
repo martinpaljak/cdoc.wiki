@@ -45,6 +45,12 @@
  - to be implemented not inside format, but with end-user application UX hints for the use case
  - single signed file inside decrypted .cdoc inside a .bdoc to be opened automatically by client software, either inside a new window or with some UI hints that relate it to the verified outer envelope
 
+## libasic
+ - Manages the specialized ZIP creation + manifest
+ - minimal or no dependencies
+   - https://github.com/vrk-kpa/xroad-public/tree/master/src/asic-util/src/main/java/ee/ria/xroad/common/asic
+   - https://github.com/open-eid/digidoc4j/tree/master/src/org/digidoc4j/impl/bdoc/asic
+
 ## Implementation steps
  - command line POC `idcrypt` Q2 2016
  - `qcryptodoc` GUI in Qt Q3 (latest Q4) 2016
