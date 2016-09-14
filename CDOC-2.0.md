@@ -27,6 +27,10 @@
 - TODO: re-use CMS for actual payload encapsulation ?
 - TODO: encrypted manifest for original mime type and other metadata?
 
+## Requirements for implementations
+- implementations SHOULD support Zip64 for files larger than 4GB
+  - implementations MUST note in accompanying documentation if they DO NOT support Zip64 
+
 ## Client logic when opening a `.bdoc` (or `.asice`) file with encrypted payload:
 - if manifest contains a **signed** file with mime type `application/x-cryptodoc`, activate "encrypted payload UI" (decrypt functionality)
  - TODO: nested view from triple wrap?
