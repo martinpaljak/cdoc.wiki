@@ -1,9 +1,9 @@
 # Small, simple and fast ASiC container handling for Java
 
-- Manages the specialized ZIP+manifest.xml creation, parsing and verification
-- No dependencies except Java 1.7
+- Manages the specialized ZIP+manifest.xml creation, parsing and structural verification
+- No dependencies except Java 1.7+
 - Aims to be easy to use, fast and resource-effective
-  - But still uses DOM+XPath for now...
+  - But still uses DOM+XPath for now ... ;(
 - MIT License
 
 ### Others:
