@@ -50,11 +50,8 @@
  - single signed file inside decrypted .cdoc inside a .bdoc to be opened automatically by client software, either inside a new window or with some UI hints that relate it to the verified outer envelope
 
 ## libasic
- - Manages the specialized ZIP creation + manifest
- - minimal or no dependencies
-   - https://github.com/vrk-kpa/xroad-public/tree/master/src/asic-util/src/main/java/ee/ria/xroad/common/asic
-   - https://github.com/open-eid/digidoc4j/tree/master/src/org/digidoc4j/impl/bdoc/asic
-   - https://github.com/difi/asic
+
+https://github.com/martinpaljak/idcrypt/wiki/asic4j
 
 ## Implementation steps
  - command line POC `idcrypt` Q2 2016
