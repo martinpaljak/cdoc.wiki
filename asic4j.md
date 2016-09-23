@@ -4,6 +4,7 @@
 - No dependencies except Java 1.7
 - Aims to be easy to use, fast and resource-effective
   - But still uses DOM+XPath for now...
+- MIT License
 
 ### Others:
  
