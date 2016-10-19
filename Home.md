@@ -1,1 +1,3 @@
-Welcome to the idcrypt wiki!
+Links
+
+http://cyberside.planet.ee/docs/worldwide-survey-of-encryption-products.pdf
