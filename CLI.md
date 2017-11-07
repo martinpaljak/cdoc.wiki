@@ -15,23 +15,7 @@ Argument to `-r` option is interpreted as:
 - You need to have a connected EstEID card to decrypt, by default
 - Specify `-k` with a path to a software key to enforce decryption with the key.
 
-
-### Decrypt a .cdoc file
- * Decrypt a file
-        cdoc -d <file>
-
-
-## Encrypt files
- * Specify recipients with `-r`
-
-        cdoc -r 38207162722
-
- * Encrypt a file to yourself and Martin, with ID-code 38207162722
- 
-        cdoc -e <file> -r 38207162722
-
- * Encrypt two files to two persons, writing the output to somefile.cdoc
-
-        cdoc file1.txt file2.txt 38207162722 38207162766 -o somefile.cdoc
- 
- * If all arguments are existing files or valid ID-codes, they are used as intended.
+**Output or multiple files**
+- If encrypting just a single file, an encrypted file with the same name will be created next to it
+- Alternatively specify `-o` as a path to a non-existing file to write the encrypted file to
+- `-o` can also point to a writable directory for decrypting the files elsewhere than the `$CWD`
