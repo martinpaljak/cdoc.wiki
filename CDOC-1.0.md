@@ -1,4 +1,4 @@
-Issues with CDOC 1.0 (and the ECC extension, CDOC 1.1)
+Issues with CDOC 1.0 (and the ECC amendment, CDOC 1.1)
 ## General notes and caveats
  * [CDOC 1.0 format](http://id.ee/public/SK-CDOC-1.0-20120625_EN.pdf) supports only AES-128 in CBC mode
    * [CDOC 1.1 amendment](https://github.com/martinpaljak/cdoc/blob/master/cdoc/src/test/resources/CDOC-A-101-7.pdf) adds support for AES-256 in GCM mode, but the payload issues remain
