@@ -1,4 +1,4 @@
-## Please refer to https://github.com/martinpaljak/cdoc/blob/master/FORMAT.md
+## Please refer to https://github.com/martinpaljak/cdoc4j/blob/master/FORMAT.md
 #### Goals
  - light on resources for processing - no XML wrapping for *data* (but OK for metadata)
  - modern ciphers, modes and key sizes - (256bits, AEAD, incl. non-NIST like Camellia, ChaCha etc)
