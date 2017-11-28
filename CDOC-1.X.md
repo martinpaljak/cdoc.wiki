@@ -6,8 +6,9 @@ Issues with CDOC 1.0 and the ECC amendment, CDOC 1.1
  * CDOC 1.0 implementations seem to use double padding: PKCS7PAD(X923PAD(payload))
    * CDOC 1.1 does not exhibit this issue, as GCM mode does not use padding
 ## Payload issues
- * CDOC 1.x format and implementations leak the original file name(s) by default via `EncryptionProperty`
+ * CDOC 1.x format and qdigidoc implementation leak the original file name(s) by default via `EncryptionProperty`
    * It is also not valid according to XML-ENC schema (content and attributes of `EncryptionProperty` are invalid)
+   * This "leaky" and non-standard structure is required by qdigidoc to enable decryption
  * CDOC 1.x has no _sensible_ support for multiple files.
  * CDOC 1.x is extra wasteful if multiple files are encrypted. The file with payload shall become XML(BASE64(AES(XML(BASE64(FILES)))) (that is: XML with base64 cryptogram inside, that decrypts to XML containing base64 encoded content).
 ## Conclusion
